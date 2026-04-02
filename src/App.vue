@@ -5,6 +5,8 @@ import ShopFilters from './components/ShopFilters.vue'
 import ProductCard from './components/ProductCard.vue'
 import CartDrawer from './components/CartDrawer.vue'
 
+const imageBasePath = `${import.meta.env.BASE_URL}product-images/`
+
 const defaultProducts = [
   {
     id: 1,
@@ -15,7 +17,7 @@ const defaultProducts = [
     reviews: 2931,
     fastDelivery: true,
     badge: 'Best Seller',
-    image: '/product-images/headphones.jpg'
+    image: `${imageBasePath}headphones.jpg`
   },
   {
     id: 2,
@@ -26,7 +28,7 @@ const defaultProducts = [
     reviews: 1240,
     fastDelivery: false,
     badge: 'Deal',
-    image: '/product-images/watch.jpg'
+    image: `${imageBasePath}watch.jpg`
   },
   {
     id: 3,
@@ -37,7 +39,7 @@ const defaultProducts = [
     reviews: 851,
     fastDelivery: true,
     badge: 'Top Rated',
-    image: '/product-images/chair.jpg'
+    image: `${imageBasePath}chair.jpg`
   },
   {
     id: 4,
@@ -48,7 +50,7 @@ const defaultProducts = [
     reviews: 447,
     fastDelivery: false,
     badge: 'Popular',
-    image: '/product-images/espresso.jpg'
+    image: `${imageBasePath}espresso.jpg`
   },
   {
     id: 5,
@@ -59,7 +61,7 @@ const defaultProducts = [
     reviews: 2102,
     fastDelivery: true,
     badge: 'Best Seller',
-    image: '/product-images/backpack.jpg'
+    image: `${imageBasePath}backpack.jpg`
   },
   {
     id: 6,
@@ -70,7 +72,7 @@ const defaultProducts = [
     reviews: 3850,
     fastDelivery: true,
     badge: 'Deal',
-    image: '/product-images/air-fryer.jpg'
+    image: `${imageBasePath}air-fryer.jpg`
   },
   {
     id: 7,
@@ -81,7 +83,7 @@ const defaultProducts = [
     reviews: 1714,
     fastDelivery: true,
     badge: 'Popular',
-    image: '/product-images/keyboard.jpg'
+    image: `${imageBasePath}keyboard.jpg`
   },
   {
     id: 8,
@@ -92,7 +94,7 @@ const defaultProducts = [
     reviews: 932,
     fastDelivery: false,
     badge: 'New',
-    image: '/product-images/shoes.jpg'
+    image: `${imageBasePath}shoes.jpg`
   }
 ]
 
